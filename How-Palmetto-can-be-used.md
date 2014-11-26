@@ -92,3 +92,5 @@ If you are using maven, you can install these files to your local repository usi
 ```
 mvn install:install-file -Dfile=./target/palmetto-0.1.0.jar -Dpackaging=jar -Djavadoc=./target/palmetto-0.1.0-javadoc.jar -Dsources=./target/palmetto-0.1.0-sources.jar
 ```
+
+If you want to know how to use the coherence inside your source code, you should 1) read the paper to understand the parts a coherence comprises and 2) take a look into the `org.aksw.palmetto.Palmetto` class.
