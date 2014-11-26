@@ -1,0 +1,90 @@
+There are three different ways, how you could want to use Palmetto.
+
+## As web service
+
+You only want to evaluate your topics or word sets? Than you should simply program a client for the REST interface of our web service. Requesting the coherence for a word set can be done using the URL of the form 
+```
+http://palmetto.aksw.org/palmetto-webapp/service/<coherence>?words=<words>
+```
+where `<words>` are the space separated words and `<coherence>` is the name of the coherence. At the moment, the following values can be used:
+* `ca`
+* `cp`
+* `cv`
+* `npmi`
+* `uci`
+* `umass`
+The response contains the coherence.
+
+If you want to request the C_V coherence for the word set "cake","apple","banana","cherry","chocolate", the URL should look like this
+```
+http://palmetto.aksw.org/palmetto-webapp/service/cv?words=cake%20apple%20banana%20cherry%20chocolate
+```
+and the response should be `text/plain` like
+```
+0.5678879445677241
+```
+
+## As Java program
+
+You would like to use Palmetto locally? No problem, it can be built as runable jar.
+
+### 1. Download and extract the index
+
+You will have to download a Lucene index containing the preprocessed Wikipedia from <a href="http://139.18.2.164/mroeder/Wikipedia_bd.zip">here</a>. By extracting the files you should get a `wikipedia_bd` directory and a `wikipedia_bd.histogramm` file. Note that the file has to be in the same directory as the `wikipedia_bd` directory.
+
+### 2. Download the program
+
+You can either download the runable jar file from <a href="http://139.18.2.164/mroeder/palmetto-0.1.0-jar-with-dependencies.jar">here</a> or you can checkout the master branch and create it by yourself using
+```
+mvn clean compile assembly:single
+```
+
+### 3. Run Palmetto
+
+The program can be started using
+```
+java -jar palmetto-0.1.0.jar <some-path>/wikipedia_bd <coherence> <topics-file>
+```
+
+You have to set insert the path to the `wikipedia_bd` directory (the program will assume that the histogramm file can be found under `<some-path>/wikipedia_bd.histogramm`).
+The two last parameters are the coherence type and a file containing your topics (see below).
+
+### Coherences
+
+At the moment, there are 6 common coherence types that you can run directly with this jar.
+
+* `C_A`
+* `C_P`
+* `C_V`
+* `NPMI`
+* `UCI`
+* `UMass`
+
+### Topics file
+
+The file containing your topics should have one single topic per line. In every line the top words of your topic are listed, separated by a single space. Your file should look like this:
+
+```
+company sell corporation own acquire purchase buy business sale owner
+age population household female family census live average median income
+```
+
+### Output
+
+The jar will simply print out the topic's coherences.
+
+## As Java library
+
+You want to include Palmetto into your own project? You can check out the last stable release using
+```
+
+```
+and install it locally using
+```
+mvn clean install
+```
+
+Another way is to download the necessary files from <a href="http://139.18.2.164/mroeder/palmetto">here</a>:
+* `palmetto-0.1.0.jar`
+* `palmetto-0.1.0-javadoc.jar` (optional)
+* `palmetto-0.1.0-sources.jar` (optional)
