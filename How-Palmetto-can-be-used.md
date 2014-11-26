@@ -75,9 +75,9 @@ The jar will simply print out the topic's coherences.
 
 ## As Java library
 
-You want to include Palmetto into your own project? You can check out the last stable release using
+You want to include Palmetto into your own project? You can check out the last stable version using
 ```
-
+git clone -b v0.1.0 https://github.com/AKSW/Palmetto.git
 ```
 and install it locally using
 ```
