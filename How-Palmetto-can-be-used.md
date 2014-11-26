@@ -88,3 +88,7 @@ Another way is to download the necessary files from <a href="http://139.18.2.164
 * `palmetto-0.1.0.jar`
 * `palmetto-0.1.0-javadoc.jar` (optional)
 * `palmetto-0.1.0-sources.jar` (optional)
+If you are using maven, you can install these files to your local repository using
+```
+mvn install:install-file -Dfile=./target/palmetto-0.1.0.jar -Dpackaging=jar -Djavadoc=./target/palmetto-0.1.0-javadoc.jar -Dsources=./target/palmetto-0.1.0-sources.jar
+```
