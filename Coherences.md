@@ -1,5 +1,5 @@
 The Palmetto library offers classes that can be combined to thousends of different coherences. The framework for these coherences is described in 
-M. R&ouml;der, A. Hinneburg, and A. Both: _Exploring the Space of Topic Coherence Measures._ In Proceedings of the eighth International Conference on Web Search and Data Mining, 2015.
+M. R&ouml;der, A. Both, and A. Hinneburg: _Exploring the Space of Topic Coherence Measures._ In Proceedings of the eighth International Conference on Web Search and Data Mining, 2015.
 
 For this publication more than 200 000 coherences have been evaluated based on the Palmetto library. For the program and the web service, these large number has been reduced to the following six most interesting coherences.
 
@@ -43,7 +43,7 @@ vectors. As similarity measure the cosinus is used. The
 coherence is the arithmetic mean of these similarities. (Note
 that this was the best coherence measure in our evalution.)
 
-Proposed in<br> M. R&ouml;der, A. Hinneburg, and A. Both:
+Proposed in<br> M. R&ouml;der, A. Both, and A. Hinneburg:
 <i>Exploring the Space of Topic Coherence Measures.</i> In
 Proceedings of the eighth International Conference on Web
 Search and Data Mining, 2015.
@@ -62,7 +62,7 @@ calculated using the confirmation measure of Fitelson's
 coherence. The coherence is the arithmetic mean of the
 confirmation measure results.
 
-Proposed in<br> M. R&ouml;der, A. Hinneburg, and A. Both:
+Proposed in<br> M. R&ouml;der, A. Both, and A. Hinneburg:
 <i>Exploring the Space of Topic Coherence Measures.</i> In
 Proceedings of the eighth International Conference on Web
 Search and Data Mining, 2015.
