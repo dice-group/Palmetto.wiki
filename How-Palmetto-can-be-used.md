@@ -1,4 +1,4 @@
-There are three different ways, how you could want to use Palmetto.
+There are three different ways, how Palmetto could be used.
 
 ## As web service
 
@@ -6,7 +6,7 @@ You only want to evaluate your topics or word sets? Than you should simply progr
 ```
 http://palmetto.aksw.org/palmetto-webapp/service/<coherence>?words=<words>
 ```
-where `<words>` are the space separated words and `<coherence>` is the name of the coherence. At the moment, the following values can be used:
+where `<words>` are the space separated words and `<coherence>` is the name of the [coherence](https://github.com/AKSW/Palmetto/wiki/Coherences). At the moment, the following values can be used:
 * `ca`
 * `cp`
 * `cv`
@@ -51,7 +51,7 @@ The two last parameters are the coherence type and a file containing your topics
 
 ### Coherences
 
-At the moment, there are 6 common coherence types that you can run directly with this jar.
+At the moment, there are 6 [common coherences](https://github.com/AKSW/Palmetto/wiki/Coherences) types that you can run directly with this jar.
 
 * `C_A`
 * `C_P`
