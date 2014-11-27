@@ -43,7 +43,7 @@ mvn clean compile assembly:single
 
 The program can be started using
 ```
-java -jar palmetto-0.1.0.jar <some-path>/wikipedia_bd <coherence> <topics-file>
+java -jar palmetto-0.1.0-jar-with-dependencies.jar <some-path>/wikipedia_bd <coherence> <topics-file>
 ```
 
 You have to set insert the path to the `wikipedia_bd` directory (the program will assume that the histogramm file can be found under `<some-path>/wikipedia_bd.histogramm`).
