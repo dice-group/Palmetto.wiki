@@ -28,7 +28,7 @@ creator.createIndex(indexDir, docIterator);
 
 ## Create a position storing index
 
-Creating the position storing index that supports the usage of window based coherences is a little bit more complicated. First of all, you will have to create a list of `org.aksw.palmetto.corpus.lucene.creation.IndexableDocument` objects. Every object contains the text of a document and the number of tokens the document contains. After that, you can create the index using the `org.aksw.palmetto.corpus.lucene.creation.PositionStoringLuceneIndexCreatorTest` class. **Note** that, after the creation of the index, you will have to create a histogram file using the `org.aksw.palmetto.corpus.lucene.creation.LuceneIndexHistogramCreator` class. (Please do not forget the last step, otherwise the coherence calculation system won't work)
+Creating the position storing index that supports the usage of window based coherences is a little bit more complicated. First of all, you will have to create a list of `org.aksw.palmetto.corpus.lucene.creation.IndexableDocument` objects. Every object contains the text of a document and the number of tokens the document contains. After that, you can create the index using the `org.aksw.palmetto.corpus.lucene.creation.PositionStoringLuceneIndexCreator` class. **Note** that, after the creation of the index, you will have to create a histogram file using the `org.aksw.palmetto.corpus.lucene.creation.LuceneIndexHistogramCreator` class. (Please do not forget the last step, otherwise the coherence calculation system won't work)
 
 ``` Java
 PositionStoringLuceneIndexCreator creator = new PositionStoringLuceneIndexCreator(
