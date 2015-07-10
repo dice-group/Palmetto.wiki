@@ -1,3 +1,5 @@
+If you are using Palmetto for an experiment or something similar that leads to a publication, please cite the paper "Exploring the Space of Topic Coherence Measures" that you can find on the project website.
+
 There are three different ways, how Palmetto could be used.
 
 ## As web service
