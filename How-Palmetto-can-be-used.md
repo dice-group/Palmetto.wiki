@@ -40,6 +40,7 @@ There is a Dutch index that has been created by van der Zwaan, Marx and Kamps. I
 
 You can either download the runable jar file from <a href="http://139.18.2.164/mroeder/palmetto/palmetto-0.1.0-jar-with-dependencies.jar">here</a> or you can checkout the master branch and create it by yourself using
 ```
+cd palmetto
 mvn clean compile assembly:single
 ```
 
@@ -85,6 +86,7 @@ git clone -b v0.1.0 https://github.com/AKSW/Palmetto.git
 ```
 and install it locally using
 ```
+cd palmetto
 mvn clean install
 ```
 
