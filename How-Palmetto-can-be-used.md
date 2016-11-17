@@ -26,6 +26,10 @@ and the response should be `text/plain` like
 0.5678879445677241
 ```
 
+### Python client
+
+Thanks to Ivan Ermilov, there is a Python client available at https://github.com/earthquakesan/palmetto-py
+
 ## As Java program
 
 You would like to use Palmetto locally? No problem, it can be built as runable jar.
