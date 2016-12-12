@@ -26,6 +26,13 @@ and the response should be `text/plain` like
 0.5678879445677241
 ```
 
+An alternative URL that can be used is
+```
+http://palmetto.aksw.org/palmetto-webapp/service/calculate?coherence=<coherence>&words=<words>
+```
+
+**Note** that it is recommended to send `GET` requests because of recent problems that seemed to be caused by `POST` requests ([#10](https://github.com/AKSW/Palmetto/issues/10),[#11](https://github.com/AKSW/Palmetto/issues/11))
+
 ### Python client
 
 Thanks to Ivan Ermilov, there is a Python client available at https://github.com/earthquakesan/palmetto-py
