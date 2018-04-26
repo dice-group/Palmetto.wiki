@@ -93,13 +93,22 @@ The jar will simply print out the topic's coherences.
 
 You want to include Palmetto into your own project? You can check out the last stable version using
 ```
-git clone -b v0.1.0 https://github.com/AKSW/Palmetto.git
+git clone -b v0.1.1 https://github.com/dice-group/Palmetto.git
 ```
-and install it locally using
+install it locally using
 ```
-cd palmetto
+cd Palmetto
 mvn clean install
 ```
+and add it as a Maven dependency
+```
+  	<dependency>
+  		<groupId>org.aksw</groupId>
+  		<artifactId>palmetto</artifactId>
+  		<version>0.1.1</version>
+  	</dependency>
+```
+
 
 Another way is to download the necessary files from <a href="http://139.18.2.164/mroeder/palmetto">here</a>:
 * `palmetto-0.1.0.jar`
