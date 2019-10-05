@@ -41,10 +41,10 @@ Thanks to Ivan Ermilov, there is a Python client available at https://github.com
 
 In case you want to run Palmetto locally and use its web API described above, you need a JDK as well as Maven installed.
 
-### 1. Download and extract the index
+#### 1. Download and extract the index
 [see here](#1-download-and-extract-the-index)
 
-### 2. Clone and build repo
+#### 2. Clone and build repo
 You need to clone this git repo and build it using Maven.
 ```
 git clone https://github.com/dice-group/Palmetto.git
@@ -53,11 +53,11 @@ mvn clean install
 cd ../webApp
 ``` 
 
-### 3. Configure the path of the index
+#### 3. Configure the path of the index
 
 In `Palmetto/webApp/src/main/resources/palmetto.properties` you should edit [`indexPath`](https://github.com/dice-group/Palmetto/blob/master/webApp/src/main/resources/palmetto.properties#L2) to point to the directory of your index.
 
-### 4. Run tomcat
+#### 4. Run tomcat
 
 There are several ways to run the web service in an application server. An easy way could be to execute the following command from within the `webApp` directory:
 ```
