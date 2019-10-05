@@ -4,7 +4,7 @@ There are three different ways, how Palmetto could be used.
 
 ## As web service
 
-You only want to evaluate your topics or word sets? Than you should simply program a client for the REST interface of our web service. Requesting the coherence for a word set can be done using the URL of the form 
+You only want to evaluate your topics or word sets? Then you should simply program a client for the REST interface of our web service. Requesting the coherence for a word set can be done using the URL of the form 
 ```
 http://palmetto.aksw.org/palmetto-webapp/service/<coherence>?words=<words>
 ```
@@ -35,7 +35,36 @@ http://palmetto.aksw.org/palmetto-webapp/service/calculate?coherence=<coherence>
 
 ### Python client
 
-Thanks to Ivan Ermilov, there is a Python client available at https://github.com/earthquakesan/palmetto-py
+Thanks to Ivan Ermilov, there is a Python client available at https://github.com/dice-group/palmetto-py
+
+### Local Palmetto service
+
+In case you want to run Palmetto locally and use its web API described above, you need a JDK as well as Maven installed.
+
+### 1. Download and extract the index
+[see here](#1-download-and-extract-the-index)
+
+### 2. Clone and build repo
+You need to clone this git repo and build it using Maven.
+```
+git clone https://github.com/dice-group/Palmetto.git
+cd Palmetto/palmetto
+mvn clean install
+cd ../webApp
+``` 
+
+### 3. Configure the path of the index
+
+In `Palmetto/webApp/src/main/resources/palmetto.properties` you should edit [`indexPath`](https://github.com/dice-group/Palmetto/blob/master/webApp/src/main/resources/palmetto.properties#L2) to point to the directory of your index.
+
+### 4. Run tomcat
+
+There are several ways to run the web service in an application server. An easy way could be to execute the following command from within the `webApp` directory:
+```
+mvn org.apache.tomcat.maven:tomcat7-maven-plugin:2.2:run -Dmaven.tomcat.port=7777
+```
+
+After that, the service should be running. You can test it by clicking on the following link: [http://localhost:7777/palmetto-webapp/](http://localhost:7777/palmetto-webapp/). Now, you should see the demo UI.
 
 ## As Java program
 
