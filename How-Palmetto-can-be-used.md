@@ -72,13 +72,13 @@ You would like to use Palmetto locally? No problem, it can be built as runable j
 
 ### 1. Download and extract the index
 
-You will have to download a Lucene index containing the preprocessed Wikipedia from <a href="http://139.18.2.164/mroeder/palmetto/Wikipedia_bd.zip">here</a>. By extracting the files you should get a `wikipedia_bd` directory and a `wikipedia_bd.histogramm` file. Note that the file has to be in the same directory as the `wikipedia_bd` directory.
+You will have to download a Lucene index containing the preprocessed Wikipedia from <a href="https://hobbitdata.informatik.uni-leipzig.de/homes/mroeder/palmetto/Wikipedia_bd.zip">here</a>. By extracting the files you should get a `wikipedia_bd` directory and a `wikipedia_bd.histogramm` file. Note that the file has to be in the same directory as the `wikipedia_bd` directory.
 
 There is a Dutch index that has been created by van der Zwaan, Marx and Kamps. It can be downloaded [here](https://zenodo.org/record/46377#.Vs8iMZDR_IU).
 
 ### 2. Download the program
 
-You can either download the runable jar file from <a href="http://139.18.2.164/mroeder/palmetto/palmetto-0.1.0-jar-with-dependencies.jar">here</a> or you can checkout the master branch and create it by yourself using
+You can either download the runable jar file from <a href="https://hobbitdata.informatik.uni-leipzig.de/homes/mroeder/palmetto/palmetto-0.1.0-jar-with-dependencies.jar">here</a> or you can checkout the master branch and create it by yourself using
 ```
 cd palmetto
 mvn clean compile assembly:single
@@ -139,7 +139,7 @@ and add it as a Maven dependency
 ```
 
 
-Another way is to download the necessary files from <a href="http://139.18.2.164/mroeder/palmetto">here</a>:
+Another way is to download the necessary files from <a href="https://hobbitdata.informatik.uni-leipzig.de/homes/mroeder/palmetto">here</a>:
 * `palmetto-0.1.0.jar`
 * `palmetto-0.1.0-javadoc.jar` (optional)
 * `palmetto-0.1.0-sources.jar` (optional)
