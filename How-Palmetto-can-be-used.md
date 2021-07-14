@@ -11,19 +11,18 @@ http://palmetto.aksw.org/palmetto-webapp/service/<coherence>?words=<words>
 where `<words>` are the space separated words and `<coherence>` is the name of the [coherence](https://github.com/AKSW/Palmetto/wiki/Coherences). At the moment, the following values can be used:
 * `ca`
 * `cp`
-* `cv`
 * `npmi`
 * `uci`
 * `umass`
-The response contains the coherence.
+The response contains the coherence. The usage of the `cv` coherence is not recommended anymore!
 
-If you want to request the C_V coherence for the word set "cake","apple","banana","cherry","chocolate", the URL should look like this
+If you want to request the C_P coherence for the word set "cake","apple","banana","cherry","chocolate", the URL should look like this
 ```
-http://palmetto.aksw.org/palmetto-webapp/service/cv?words=cake%20apple%20banana%20cherry%20chocolate
+http://palmetto.aksw.org/palmetto-webapp/service/cp?words=cake%20apple%20banana%20cherry%20chocolate
 ```
 and the response should be `text/plain` like
 ```
-0.5678879445677241
+0.8696366974967441
 ```
 
 An alternative URL that can be used is
