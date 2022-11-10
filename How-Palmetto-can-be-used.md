@@ -38,12 +38,42 @@ Thanks to Ivan Ermilov, there is a Python client available at https://github.com
 
 ### Local Palmetto service
 
-In case you want to run Palmetto locally and use its web API described above, you need a JDK as well as Maven installed.
+In case you want to run Palmetto locally and use its web API described above, we suggest to use the dockerized version. The second solution is to build the project locally.
 
-#### 1. Download and extract the index
-[see here](#1-download-and-extract-the-index)
+#### Download and extract the index
+In any case, you need to download and extract the index (unless you have an own index).
 
-#### 2. Clone and build repo
+#### Using Docker image
+Let's assume the index has been extracted to the path `/path/to/indexes`. After extraction, the directory should contain the `wikipedia_bd` directory and the `wikipedia_bd.histogram` file. If your index has a different name, you should have a look at the configuration section below.
+```
+path
++- to
+  +- indexes
+    +- wikipedia_bd
+    +- wikipedia_bd.histogram
+```
+##### Execution
+After that, the container can be run the following way:
+```
+docker run -p 7777:8080 -d -v /path/to/indexes/:/usr/local/indexes/:ro dicegroup/palmetto-service
+```
+After that the demo application can be accessed using `http://localhost:7777/`.
+
+##### Configuration
+Note that the default values of parameters defined in the [configuration file](https://github.com/dice-group/Palmetto/blob/master/webApp/src/main/resources/palmetto.properties) can be overridden by using environmental variables. For increasing the number of words to 15, we add the following parameter to the command above:
+```
+-e org.aksw.palmetto.webapp.resources.AbstractCoherenceResource.maxWords=15
+```
+It should also be noted that by default, the name of the index is assumed as `wikipedia_bd`. If this is not the case for your index, you should set the path of the index within the Docker container including the index name:
+```
+-e org.aksw.palmetto.webapp.resources.AbstractCoherenceResource.indexPath=/usr/local/indexes/my-own-index
+```
+
+#### Compile the project
+
+To compile the project (e.g., after adapting the code base itself), you need a JDK as well as Maven installed.
+
+##### 2. Clone and build repo
 You need to clone this git repo and build it using Maven.
 ```
 git clone https://github.com/dice-group/Palmetto.git
@@ -52,11 +82,11 @@ mvn clean install
 cd ../webApp
 ``` 
 
-#### 3. Configure the path of the index
+##### 3. Configure the path of the index
 
 In `Palmetto/webApp/src/main/resources/palmetto.properties` you should edit [`indexPath`](https://github.com/dice-group/Palmetto/blob/master/webApp/src/main/resources/palmetto.properties#L2) to point to the directory of your index.
 
-#### 4. Run tomcat
+##### 4. Run tomcat
 
 There are several ways to run the web service in an application server. An easy way could be to execute the following command from within the `webApp` directory:
 ```
