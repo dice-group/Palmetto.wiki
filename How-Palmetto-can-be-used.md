@@ -107,7 +107,7 @@ There is a Dutch index that has been created by van der Zwaan, Marx and Kamps. I
 
 ### 2. Download the program
 
-You can either download the runable jar file from <a href="https://hobbitdata.informatik.uni-leipzig.de/homes/mroeder/palmetto/palmetto-0.1.0-jar-with-dependencies.jar">here</a> or you can checkout the master branch and create it by yourself using
+You can either download the runable jar file from <a href="https://github.com/dice-group/Palmetto/releases/download/v0.1.5/palmetto-0.1.5-exec.jar">here</a> or you can checkout the master branch and create it by yourself using
 ```
 cd palmetto
 mvn clean compile assembly:single
@@ -117,7 +117,7 @@ mvn clean compile assembly:single
 
 The program can be started using
 ```
-java -jar palmetto-0.1.0-jar-with-dependencies.jar <some-path>/wikipedia_bd <coherence> <topics-file>
+java -jar palmetto-0.1.5-exec.jar <some-path>/wikipedia_bd <coherence> <topics-file>
 ```
 
 You have to set insert the path to the `wikipedia_bd` directory (the program will assume that the histogramm file can be found under `<some-path>/wikipedia_bd.histogramm`).
@@ -147,34 +147,41 @@ age population household female family census live average median income
 
 The jar will simply print out the topic's coherences.
 
-## As Java library
+
 
 You want to include Palmetto into your own project? You can check out the last stable version using
 ```
-git clone -b v0.1.1 https://github.com/dice-group/Palmetto.git
+git clone -b v0.1.5 https://github.com/dice-group/Palmetto.git
 ```
 install it locally using
 ```
-cd Palmetto
-mvn clean install
+cd Palmetto/palmetto
+mvn install
 ```
 and add it as a Maven dependency
 ```
   	<dependency>
   		<groupId>org.aksw</groupId>
   		<artifactId>palmetto</artifactId>
-  		<version>0.1.1</version>
+  		<version>0.1.5</version>
   	</dependency>
 ```
 
 
-Another way is to download the necessary files from <a href="https://hobbitdata.informatik.uni-leipzig.de/homes/mroeder/palmetto">here</a>:
-* `palmetto-0.1.0.jar`
-* `palmetto-0.1.0-javadoc.jar` (optional)
-* `palmetto-0.1.0-sources.jar` (optional)
-If you are using maven, you can install these files to your local repository using
+Another way is to download it directly from our Maven repository by adding the following lines to your project's pom file:
 ```
-mvn install:install-file -Dfile=./target/palmetto-0.1.0.jar -Dpackaging=jar -Djavadoc=./target/palmetto-0.1.0-javadoc.jar -Dsources=./target/palmetto-0.1.0-sources.jar
+    <repositories>
+        <repository>
+            <id>maven.aksw.internal</id>
+            <name>University Leipzig, AKSW Maven2 Repository</name>
+            <url>https://maven.aksw.org/archiva/repository/internal</url>
+        </repository>
+        <repository>
+            <id>maven.aksw.snapshots</id>
+            <name>University Leipzig, AKSW Maven2 Repository</name>
+            <url>https://maven.aksw.org/archiva/repository/snapshots</url>
+        </repository>
+    </repositories>
 ```
 
 If you want to know how to use the coherence inside your source code, you should 1) read the paper to understand the parts a coherence comprises and 2) take a look into the `org.aksw.palmetto.Palmetto` class.
